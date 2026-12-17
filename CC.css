@@ -1,0 +1,43 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  min-height: 100vh;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  font-family: Arial, sans-serif;
+  text-align: center;
+}
+
+.canvas h1 {
+  margin-bottom: 10px;
+}
+
+.button {
+  display: inline-block;
+  width: 60px;
+  height: 60px;
+  margin: 4px;
+  border: 2px solid black;
+  border-radius: 10px;
+  cursor: pointer;
+  vertical-align: middle;
+  cursor: pointer;
+}
+
+
+.canvas h2 {
+  margin-top: 10px;
+  margin-bottom: 4px;
+}
+
+#green  { background-color: green; }
+#yellow { background-color: yellow; }
+#aqua   { background-color: blue; }
+#white  { background-color: white; }
+#violet { background-color: violet; }
+
